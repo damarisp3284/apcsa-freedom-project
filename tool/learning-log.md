@@ -42,6 +42,16 @@
 * <img width="757" height="411" alt="Screenshot 2026-11-26 at 12 19 21 AM" src="https://github.com/user-attachments/assets/b3d45e7f-1d58-40c9-92b4-7e6deefcc068" />
 * <img width="1408" height="881" alt="Screenshot 2026-11-26 at 12 20 03 AM" src="https://github.com/user-attachments/assets/2ebbdc22-1ef7-4bc2-aaff-cce5e826f2ee" />
 
+---
+
+### 12/12/26
+* Watched a <a href ="https://youtu.be/Js05B8Z1ivE?si=QqZQITaTZhBcj4NX">Python Guide<a/> that may help me work with Flask
+* Another <a href ="https://youtu.be/fWjsdhR3z3c?si=I_eEl93CgzLvyqNN">Python tutorial</a>
+* <img width="497" height="371" alt="Screenshot 2026-12-12 at 9 37 51 PM" src="https://github.com/user-attachments/assets/6cf1a013-4e84-4a60-9610-e2f742300d92" />
+* <img width="453" height="117" alt="Screenshot 2026-12-12 at 9 40 35 PM" src="https://github.com/user-attachments/assets/c9783097-3065-43cf-8606-4810361751e6" />
+* I currently want to learn more about Python as it's based off of it so having some understanding I will be able to fully know and use commands for Flask. Also, taking notes next to my Flask notes.
+* Next I would like to continue to tinker with a random idea I may have and want to test out my skills 
+
 
 
 
