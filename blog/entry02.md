@@ -24,6 +24,10 @@ Since Flask is Python based I couldn't grasp certain commands that some tutorial
 
 But on my own time I try to use my knowledge from the tutorials, although it is different from what I am currently learning (Java) it's interesting between the similarities that both `Python` and `Java` but the only difference is that in `Python` we don't use *semicolons* whereas from my experiences in `Java` and `JavaScript` we would **have** to use it or else our code won't run.
 
+Some of the tutorials that has helped me are <a href ="https://youtu.be/Js05B8Z1ivE?si=QqZQITaTZhBcj4NX">Python Guide<a/> and another <a href ="https://youtu.be/fWjsdhR3z3c?si=I_eEl93CgzLvyqNN">Python tutorial</a>.
+
+---
+
 <img width="497" height="371" alt="Screenshot 2026-12-12 at 9 37 51 PM" src="https://github.com/user-attachments/assets/6cf1a013-4e84-4a60-9610-e2f742300d92" />
 
 <img width="453" height="117" alt="Screenshot 2026-12-12 at 9 40 35 PM" src="https://github.com/user-attachments/assets/c9783097-3065-43cf-8606-4810361751e6" />
