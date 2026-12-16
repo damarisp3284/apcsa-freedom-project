@@ -2,7 +2,7 @@
 ##### 12/15/26
 ### Introduction + Plan
 
-With Thanksgiving break ending we have returned back into class. After *Blog 1* we have still continued to tinker and develop our skills using our tools. But now that time has passed and **Winter Break** is right around the corner I will manage my time into for my project while enjoying my time with family before the year ends.
+With Thanksgiving break ending we have returned back into class. After *Blog 1* we have still continued to tinker and develop our skills using our tools. But now that time has passed and **Winter Break** is right around the corner I will manage my time into for my project while enjoying my time with family before the year ends. Especially giving my time more on learning Python and taking notes to then use this progress and knowledge to tinker my own mini project with Flask.
 
 My progress has been slow but steady, I have managed to tinker a project idea that I had found from a <a href = "https://youtu.be/5aYpkLfkgRE?si=7Y1ZN2_yXv7xecFX"> Flask tutorial</a>. Using my own meme images I managed to create my own *meme generator*.
 
