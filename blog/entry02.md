@@ -2,7 +2,7 @@
 ##### 12/15/26
 ### Introduction + Plan
 
-After *Blog 1* we have still continued to tinker and develop our skills using our tools. My progress has been slow but steady, I have managed to tinker a project idea that I had found from
+After *Blog 1* we have still continued to tinker and develop our skills using our tools. My progress has been slow but steady, I have managed to tinker a project idea that I had found from a <a href = "https://youtu.be/5aYpkLfkgRE?si=7Y1ZN2_yXv7xecFX"> Flask tutorial</a>. Using my own meme images I managed to create my own *meme generator*. 
 
 ---
 
